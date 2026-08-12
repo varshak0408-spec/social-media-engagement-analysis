@@ -1,2 +1,2 @@
 # social-media-engagement-analysis
-Exploratory data analysis of social media engagement data using Python (Pandas, Seaborn) — platform, content type, and regional engagement trends.
+Analysis of social media engagement data (Likes, Comments, Shares, Reach) across platforms like Instagram, LinkedIn, and TikTok using Python. Explores engagement trends by content type, audience demographics, and location using Pandas, Matplotlib, and Seaborn — with key insights and recommendations for content strategy.
